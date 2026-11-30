@@ -38,6 +38,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [ShipAhead](https://shipahe.ad) - The NuxtJS boilerplate to ship your SaaS, AI tool, or your next big app.
 *   [ShipFast](https://shipfa.st/) - The NextJS boilerplate to build your SaaS, AI tool, or Crypto app.
 *   [StartFast](https://startfa.st) - A curated directory to find the perfect stack and tools for your launch.
+*   [Zelo](https://github.com/JinPen-G/Zelo) - MIT NestJS/React SaaS foundation with tenant RBAC, subscriptions, shared administration, and pluggable business modules.
 
 ## AI & LLM Tools
 *Integrate intelligence into your app.*
