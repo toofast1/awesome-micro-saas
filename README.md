@@ -44,7 +44,7 @@ This list focuses on the **essential tools** that save you hours of development 
 
 *   [LangChain](https://www.langchain.com/) - Framework for developing applications powered by language models.
 *   [OpenAI API](https://openai.com/blog/openai-api) - The standard for LLM integration.
-*   [Sandscale](https://sandscale.dev/) - Firecracker microVM sandboxes where AI agents run code, with policy controls and audit logs.
+*   [Sandscale](https://sandscale.dev/) - Moves coding-agent work off the laptop. Each developer gets up to 30 environments, each with up to 16 cores and 32 GB of memory.
 *   [Vercel AI SDK](https://sdk.vercel.ai/docs) - The TypeScript toolkit for building AI-powered applications.
 
 ## Authentication
