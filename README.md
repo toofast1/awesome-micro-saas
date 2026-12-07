@@ -67,6 +67,7 @@ This list focuses on the **essential tools** that save you hours of development 
 
 *   [AgentaOS](https://agentaos.ai/) - Merchant of record for cards and subscriptions, with payouts to your own bank and no company abroad needed.
 *   [Lemon Squeezy](https://www.lemonsqueezy.com/) - Payments, tax, and subscriptions (Merchant of Record).
+*   [MilestoneInvoice](https://xbtsc.com/tools/milestone-invoice?utm_source=github_awesome) - Zero-login cross-border freelance developer invoice generator with 1-click US W-8BEN (0% withholding) & EU/UK Reverse Charge VAT presets, milestone split billing, and Wise/ACH/IBAN payout rails ($0 core, $7.9 one-time Pro).
 *   [Paddle](https://www.paddle.com/) - Complete payments infrastructure for SaaS.
 *   [Stripe](https://stripe.com/) - The standard for online payments.
 
