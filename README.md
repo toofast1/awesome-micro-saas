@@ -105,6 +105,7 @@ This list focuses on the **essential tools** that save you hours of development 
 ## Legal & Compliance
 *Protect your business.*
 
+*   [ScopeQuote](https://xbtsc.com/tools/scope-quote?utm_source=github&utm_medium=awesome&utm_campaign=micro-saas) - Zero-login interactive freelance proposal, add-on calculator, and client sign-off page.
 *   [Termly](https://termly.io/) - Free privacy policy generator.
 
 ---
