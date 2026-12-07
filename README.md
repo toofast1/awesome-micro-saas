@@ -68,6 +68,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [AgentaOS](https://agentaos.ai/) - Merchant of record for cards and subscriptions, with payouts to your own bank and no company abroad needed.
 *   [Lemon Squeezy](https://www.lemonsqueezy.com/) - Payments, tax, and subscriptions (Merchant of Record).
 *   [Paddle](https://www.paddle.com/) - Complete payments infrastructure for SaaS.
+*   [Pocketsflow](https://www.pocketsflow.com/) - Merchant of record for digital products, subscriptions and software licenses, with global payouts.
 *   [Stripe](https://stripe.com/) - The standard for online payments.
 
 ## Design & UI Libraries
