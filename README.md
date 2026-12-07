@@ -105,6 +105,7 @@ This list focuses on the **essential tools** that save you hours of development 
 ## Legal & Compliance
 *Protect your business.*
 
+*   [ChangeOrder](https://xbtsc.com/tools/change-order?utm_source=github&utm_medium=awesome&utm_campaign=micro-saas) - Zero-login freelance change order and scope-creep sign-off links with audit timestamps.
 *   [Termly](https://termly.io/) - Free privacy policy generator.
 
 ---
