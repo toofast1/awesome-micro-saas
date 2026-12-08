@@ -66,6 +66,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *Monetize your product.*
 
 *   [AgentaOS](https://agentaos.ai/) - Merchant of record for cards and subscriptions, with payouts to your own bank and no company abroad needed.
+*   [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - Ed25519 prepaid virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ gift cards via OpenAPI 3.0.3 and MIT MCP servers (zero crypto-withdrawal endpoints).
 *   [Lemon Squeezy](https://www.lemonsqueezy.com/) - Payments, tax, and subscriptions (Merchant of Record).
 *   [Paddle](https://www.paddle.com/) - Complete payments infrastructure for SaaS.
 *   [Stripe](https://stripe.com/) - The standard for online payments.
