@@ -38,6 +38,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [ShipAhead](https://shipahe.ad) - The NuxtJS boilerplate to ship your SaaS, AI tool, or your next big app.
 *   [ShipFast](https://shipfa.st/) - The NextJS boilerplate to build your SaaS, AI tool, or Crypto app.
 *   [StartFast](https://startfa.st) - A curated directory to find the perfect stack and tools for your launch.
+*   [BloomingChat](https://github.com/heyblooming1700/svelte-supabase-ai-chat-starter) - Mobile-first AI character chat starter kit built with Svelte, Supabase, and Cloudflare Pages.
 
 ## AI & LLM Tools
 *Integrate intelligence into your app.*
