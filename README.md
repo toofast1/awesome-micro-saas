@@ -106,6 +106,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *Protect your business.*
 
 *   [Termly](https://termly.io/) - Free privacy policy generator.
+*   [LLCformation.cc](https://llcformation.cc/non-us-founders) - Primary-source 2027 US LLC state fees, annual reports, EIN without SSN, and 20+ formation service totals for US and non-US Micro-SaaS founders.
 
 ---
 
