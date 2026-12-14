@@ -101,6 +101,7 @@ This list focuses on the **essential tools** that save you hours of development 
 
 *   [Plausible](https://plausible.io/) - Lightweight and open-source Google Analytics alternative.
 *   [PostHog](https://posthog.com/) - Product analytics, session recording, feature flags, and A/B testing.
+*   [TrustAnalytics](https://www.trustcomponent.com/en/products/analytics) - Cookieless website analytics with custom events, conversion goals, and a free one-site plan.
 
 ## Legal & Compliance
 *Protect your business.*
