@@ -43,6 +43,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *Integrate intelligence into your app.*
 
 *   [LangChain](https://www.langchain.com/) - Framework for developing applications powered by language models.
+*   [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI operators for lead response, qualification, booking, CRM sync, and automated workflows with human oversight.
 *   [OpenAI API](https://openai.com/blog/openai-api) - The standard for LLM integration.
 *   [Vercel AI SDK](https://sdk.vercel.ai/docs) - The TypeScript toolkit for building AI-powered applications.
 
