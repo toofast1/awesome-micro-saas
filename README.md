@@ -38,6 +38,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [ShipAhead](https://shipahe.ad) - The NuxtJS boilerplate to ship your SaaS, AI tool, or your next big app.
 *   [ShipFast](https://shipfa.st/) - The NextJS boilerplate to build your SaaS, AI tool, or Crypto app.
 *   [StartFast](https://startfa.st) - A curated directory to find the perfect stack and tools for your launch.
+*   [Supastack](https://supastack.dev/) - Cross-platform AI SaaS boilerplate for Next.js, Expo mobile, and Tauri desktop.
 
 ## AI & LLM Tools
 *Integrate intelligence into your app.*
