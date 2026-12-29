@@ -44,6 +44,7 @@ This list focuses on the **essential tools** that save you hours of development 
 
 *   [LangChain](https://www.langchain.com/) - Framework for developing applications powered by language models.
 *   [OpenAI API](https://openai.com/blog/openai-api) - The standard for LLM integration.
+*   [TranscriptFeed](https://transcriptfeed.com) - YouTube transcript API, RAG chunking, batch export, and hosted MCP server for AI apps.
 *   [Vercel AI SDK](https://sdk.vercel.ai/docs) - The TypeScript toolkit for building AI-powered applications.
 
 ## Authentication
