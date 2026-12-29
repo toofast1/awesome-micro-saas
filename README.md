@@ -45,6 +45,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [LangChain](https://www.langchain.com/) - Framework for developing applications powered by language models.
 *   [OpenAI API](https://openai.com/blog/openai-api) - The standard for LLM integration.
 *   [Vercel AI SDK](https://sdk.vercel.ai/docs) - The TypeScript toolkit for building AI-powered applications.
+- [Image to Video AI](https://image-to-video.im) - Browser-based image-to-video tool with 1 free daily AI starting still (no login, no card) and pay-as-you-go HD video packs.
 
 ## Authentication
 *Secure user login.*
