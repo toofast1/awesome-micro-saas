@@ -69,6 +69,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [Lemon Squeezy](https://www.lemonsqueezy.com/) - Payments, tax, and subscriptions (Merchant of Record).
 *   [Paddle](https://www.paddle.com/) - Complete payments infrastructure for SaaS.
 *   [Stripe](https://stripe.com/) - The standard for online payments.
+*   [Stripe Fee Calculator](https://stripe-fee-calculator-six.vercel.app/) - Calculate Stripe fees, payouts and reverse pricing before you set prices.
 
 ## Design & UI Libraries
 *Look professional without a designer.*
