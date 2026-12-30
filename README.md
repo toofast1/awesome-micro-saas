@@ -105,6 +105,7 @@ This list focuses on the **essential tools** that save you hours of development 
 ## Legal & Compliance
 *Protect your business.*
 
+*   [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) - Automated EU and UK Amazon VAT, IOSS, and OSS reconciliation Chrome extension.
 *   [Termly](https://termly.io/) - Free privacy policy generator.
 
 ---
