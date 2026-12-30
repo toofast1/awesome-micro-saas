@@ -45,6 +45,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [LangChain](https://www.langchain.com/) - Framework for developing applications powered by language models.
 *   [OpenAI API](https://openai.com/blog/openai-api) - The standard for LLM integration.
 *   [Vercel AI SDK](https://sdk.vercel.ai/docs) - The TypeScript toolkit for building AI-powered applications.
+*   [Alook](https://alook.ai/ai-team-chat) - Open-source (Apache-2.0) multiplayer AI team chat for teams, clients & local coding agents with zero per-seat fees.
 
 ## Authentication
 *Secure user login.*
