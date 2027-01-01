@@ -83,6 +83,7 @@ This list focuses on the **essential tools** that save you hours of development 
 *   [Coolify](https://coolify.io/) - Open-source, self-hostable Heroku/Vercel alternative.
 *   [Railway](https://railway.app/) - Infrastructure, instantly.
 *   [Vercel](https://vercel.com/) - Develop, preview, and ship.
+*   [Zipline](https://zipline.fast) - Managed Linux runners for GitHub Actions, with 12,000 free vCPU-minutes every month.
 
 ## Marketing & SEO
 *Get traffic and users.*
