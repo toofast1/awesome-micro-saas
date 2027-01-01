@@ -15,6 +15,7 @@ This list focuses on the **essential tools** that save you hours of development 
 **→ [AI & Tech Products](https://startfa.st)**
 
 ---
+* [Feedvote](https://feedvote.app) - Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
 
 ## Contents
 
